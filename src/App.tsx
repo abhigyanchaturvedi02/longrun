@@ -125,7 +125,7 @@ export function App() {
           <Order good={order.good} bad={order.bad} />
         </section>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. The market figures are assumptions, not forecasts, tax is not modelled, and this is not financial advice. Your plan stays in this browser. <a href="https://github.com/abhigyanchaturvedi02/longrun">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. The market figures are assumptions, not forecasts, tax is not modelled, and this is not financial advice. Your plan stays in this browser. <a href="https://github.com/abhigyanchaturvedi02/longrun">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
